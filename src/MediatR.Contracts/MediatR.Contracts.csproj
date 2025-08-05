@@ -20,7 +20,8 @@
     <Deterministic>true</Deterministic>
     <Version>2.0.1</Version>
     <RootNamespace>MediatR</RootNamespace>
-
+    <AssemblyName>BSynchro.MediatR.Contracts</AssemblyName>
+    <PackageId>BSynchro.MediatR.Contracts</PackageId>
   </PropertyGroup>
 
   <ItemGroup>

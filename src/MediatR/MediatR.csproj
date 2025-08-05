@@ -21,6 +21,9 @@
     <EmbedUntrackedSources>true</EmbedUntrackedSources>
     <Deterministic>true</Deterministic>
     <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
+    <Version>12.5.0</Version>
+    <AssemblyName>BSynchro.MediatR</AssemblyName>
+    <PackageId>BSynchro.MediatR</PackageId>
   </PropertyGroup>
 
   <ItemGroup>
